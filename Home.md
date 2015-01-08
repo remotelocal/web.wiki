@@ -31,3 +31,8 @@
 	- capstrano/Code Deploy
 	- iOS
 	- English
+
+
+メモ
+
+* AWSのmicro.t2は$0.020/hour。1時間2円、1日48円、1月1440円。
